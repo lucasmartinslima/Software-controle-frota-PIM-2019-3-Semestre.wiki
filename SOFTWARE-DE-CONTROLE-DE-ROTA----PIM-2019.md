@@ -28,7 +28,7 @@ usuários portadores de deficiência consigam utilizá-lo. A empresa deve
 auxiliar aos seus clientes a migração para veículos com fontes renováveis e
 limpas de energia. Aqui seguem alguns dos itens já gerenciados pela
 empresa:
-****1. Veículos
+1. Veículos
 2. Seguros
 3. Motoristas (CNH, exames médicos etc.)
 4. Viagens (rotas, ocupantes do veículo etc.)
