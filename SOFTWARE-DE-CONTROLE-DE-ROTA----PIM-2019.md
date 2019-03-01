@@ -12,7 +12,7 @@ frotas de veículos no território nacional.
 
 **CONTEÚDO DO TRABALHO**
 
-Uma empresa de controle de frotas de veículos acaba de fechar um
+Uma empresa de ___controle de frotas de veículos___ acaba de fechar um
 contrato para gerenciar a frota de uma empresa da área de telecomunicações.
 Atualmente são gerenciadas pequenas frotas usando planilhas em Excel. Para
 atender este contrato será desenvolvido um sistema, e por isso contratou-se
@@ -22,11 +22,11 @@ empresa possui alguns veículos que eventualmente aluga para o cliente. No
 entanto, o foco é gerenciar os veículos do cliente. Apesar de inicialmente o
 objetivo é de atender uma grande frota de um cliente do ramo de
 telecomunicações em todo Brasil, a estratégia de negócio é poder atender
-outros tipos de frota e de outros futuros clientes, pequenos ou grandes. O
+outros tipos de frota e de outros futuros clientes, pequenos ou grandes. ___O
 sistema deverá ter algumas partes acessíveis para que eventuais
-usuários portadores de deficiência consigam utilizá-lo. A empresa deve
-auxiliar aos seus clientes a migração para veículos com fontes renováveis e
-limpas de energia. Aqui seguem alguns dos itens já gerenciados pela
+usuários portadores de deficiência consigam utilizá-lo.___ A empresa deve
+auxiliar aos seus clientes a ___migração para veículos com fontes renováveis e
+limpas de energia.___ Aqui seguem alguns dos itens já gerenciados pela
 empresa:
 1. Veículos
 2. Seguros
